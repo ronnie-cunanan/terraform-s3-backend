@@ -26,7 +26,9 @@ pipeline {
                     def backendKey = "envs/${params.ENVIRONMENT}/terraform.tfstate"
 
                     sh """
-                        terraform init -input=false -backend-config="key=${backendKey}"
+                        terraform init -input=false \
+                            -backend-config="region=us-east-1" \
+                            -backend-config="key=${backendKey}"
                     """
                 }
             }
