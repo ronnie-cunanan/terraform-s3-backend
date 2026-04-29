@@ -1,7 +1,7 @@
 terraform {
   backend "s3" {
     bucket         = "tf-state-bucket"
-    region         = "ap-southeast-2"
+    region         = "us-east-1"
     dynamodb_table = "terraform-locks"
     encrypt        = true
   }
