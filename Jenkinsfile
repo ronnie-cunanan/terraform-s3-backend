@@ -27,7 +27,7 @@ pipeline {
 
                     sh """
                         terraform init -input=false \
-                            -backend-config="region=us-east-1" \
+                            -backend-config="region=ap-southeast-2" \
                             -backend-config="key=${backendKey}"
                     """
                 }

@@ -1,5 +1,5 @@
 resource "aws_s3_bucket" "tf_state" {
-  bucket = "tf-state-bucket"
+  bucket = "tf-s3-backend-bucket"
 }
 
 resource "aws_s3_bucket_versioning" "tf_state" {
